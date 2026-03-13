@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\UnityEngineStubs\UnityEngineStubs.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Assets\Scripts\ObjectPool.cs" Link="ObjectPool.cs" />
+    <Compile Include="..\..\Assets\Scripts\ObjectPoolContainer.cs" Link="ObjectPoolContainer.cs" />
+    <Compile Include="..\..\Assets\Scripts\PoolManager.cs" Link="PoolManager.cs" />
+    <Compile Include="..\..\Assets\Scripts\Singleton.cs" Link="Singleton.cs" />
+  </ItemGroup>
+</Project>

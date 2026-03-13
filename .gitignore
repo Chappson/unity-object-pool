@@ -6,10 +6,16 @@
 *.unityproj
 *.sln
 *.userprefs
-*.sln
 *.Thumbs.db
 *.suo
 *.dgml
 /obj
 /Reference
 /_ReSharper.*-csharp
+
+# Dev build infrastructure (override Unity gitignore for dev/ folder)
+!dev/**/*.csproj
+!dev/**/*.sln
+!dev/*.sln
+dev/**/bin/
+dev/**/obj/
