@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -58,7 +58,7 @@ namespace MonsterLove.Collections
 
 			if (container == null)
 			{
-				container = CreateConatiner();
+				container = CreateContainer();
 			}
 
 			container.Consume();
